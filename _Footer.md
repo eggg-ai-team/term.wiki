@@ -1,0 +1,2 @@
+- [개인정보 이용약관](https://github.com/eggg-ai-team/term/wiki/개인정보-이용약관)
+- [서비스 이용약관](https://github.com/eggg-ai-team/term/wiki/서비스-이용약관)
